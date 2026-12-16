@@ -65,3 +65,6 @@ Chip layout: `librelane config5.json`
 - A very quiet slow flow could be missed. A flow already under way at power-up
   would be learned as background noise.
 - Not run on an FPGA or fabricated.
+- Strong impacts, footsteps, vehicles and rain-like noise can cause false alarms
+  in synthetic tests. A confirmation time was tried and rejected: on test T-2 it
+  delayed the alarm by about 7 s (100-250 ms) or missed it (500 ms and 1 s).
