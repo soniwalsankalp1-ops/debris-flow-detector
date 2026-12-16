@@ -35,7 +35,7 @@ added after each recording. That tail is not recorded data.
 | Die size | 220 x 220 um |
 | Clock | 25 ns (40 MHz) |
 | Setup / hold slack | +4.73 ns / +0.08 ns |
-| Estimated power | 2.24 mW |
+| Estimated power | 2.35 mW |
 | DRC, LVS, antenna | Pass |
 | Lint warnings | 0 |
 | Max slew violations | 0 (all 9 corners) |
